@@ -1,0 +1,7 @@
+base_url: "https://stage.yourapp.com"
+
+username: "stage_user"
+
+password: "stage_password"
+
+environment: "STAGE"

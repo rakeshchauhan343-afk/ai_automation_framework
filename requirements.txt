@@ -1,0 +1,11 @@
+playwright
+pytest
+pytest-html
+allure-pytest
+requests
+jira
+python-dotenv
+pyyaml
+openpyxl
+pytest-rerunfailures
+pytest-xdist
